@@ -9,7 +9,7 @@ function App() {
   console.log(info)
 
   return (
-    <div className='text-white h-screen w-full' p-1 style={{backgroundImage:`url("https://carnegieendowment.org/static/media/images/iStock-1817460767.jpg")`,
+    <div className='text-white h-screen w-full' md:p-1 style={{backgroundImage:`url("https://carnegieendowment.org/static/media/images/iStock-1817460767.jpg")`,
     backgroundSize: "cover",       
     backgroundPosition: "center", 
     backgroundRepeat: "no-repeat"
