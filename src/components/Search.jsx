@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import useData from "../hooks/UseData";
 import { useNavigate } from "react-router-dom";
-import Coindetail from "./coinDetail";
+import Coindetail from "./Coindetail";
 
 function Search() {
     const [inputShow, setInputShow] = useState("")

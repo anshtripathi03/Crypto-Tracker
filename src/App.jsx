@@ -3,7 +3,7 @@ import useData from './hooks/UseData'
 import Search from './components/Search'
 import './index.css'
 import Home from './components/Home'
-import Coindetail from './components/coinDetail'
+import Coindetail from './components/Coindetail'
 function App() {
   const {info} = useData();
   console.log(info)
